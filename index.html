@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figma Project</title>
+    <link rel="stylesheet" href="figma.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+    <div class="container">
+        <div class="heroImage">
+            <img src="2756BackgroundImage.png">
+        </div>
+        
+        <div class="login-section">
+            <div class="logo">
+                <img src="Frame 28984headerImage.png">
+            </div>
+            <h3>Nice to see you again</h3>
+
+            <form>
+                <label>Login</label>
+                <input type="text" id="login" placeholder="Email or Phone number">
+                <small class="error" id="loginError"></small>
+
+                <label>Password</label>
+                <div class="password-box">
+                    <input type="password" id="password" placeholder="Enter Password">
+                    <small class="error" id="passwordError"></small>
+                </div>
+                <div class="options">
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="remember">
+                        <span class="slider"></span>
+                    </label>
+                    <span class="remember-text">Remember Me</span>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+                <button type="button" class="signin-btn" onclick="validateLogin()"> Sign In</button>
+                <button class="google-signin">
+                    <img src="Other-Pay-Methodgoogleicon.png">
+                    Or sign in with Google</button>
+
+                <p class="signup">
+                    Don't have an account?
+                    <a href="">Sign up now</a>
+                </p>
+            </form>
+        </div>
+    </div>
+    <script src="figma.js"></script>
+</body>
+</html>
